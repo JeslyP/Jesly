@@ -105,6 +105,14 @@ github.com/JeslyP/NHS-Data-Science-Project-. Tools: Python, Pandas, SQL, SQLite,
 - Found and fixed the original notebook's bug: it filtered on a `No-Show` status that doesn't exist.
 - Wrote SQL reports with outer joins (hospitals per city, departments, preferred patients) and an ethics analysis.
 
+### BEng Dissertation: Mitigating Guilt and Interruption, University of York (April 2026)
+Case study: projects/micro-breaks/. Methods: Research through Design, diary study, semi-structured interviews, directed content analysis, storyboards
+- 8 participants, 29 diary entries over 3 days, then interviews of about 30 to 45 minutes each. University ethics approval, informed consent, anonymised data.
+- Guilt: 19 of 29 entries and 8 of 8 interviews. Time pressure: 21 of 29 entries. Fear of not restarting: 10 of 29.
+- Three storyboarded concepts, each revised. Favourite / least favourite: Digital Nudge 2/2, Ambient Glow 3/4, Tangible Ritual 3/0.
+- Output: three design principles and the "commitment threshold" idea. **Storyboards only; no working prototype was built.**
+- Don't publish the full PDF: it lists each participant's age, gender, course and year.
+
 ### Autonomous Robotics System, University of York (January 2026)
 github.com/JeslyP/AUROJES2025. Tools: Python, ROS2, Nav2, Gazebo, Docker
 - Autonomous multi-robot barrel-collection system for TurtleBot3 Waffle Pi robots in a Gazebo simulation.
