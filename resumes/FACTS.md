@@ -49,10 +49,7 @@ Grand Turk, Turks and Caicos Islands · github.com/JeslyP/dk-car-rentals
 - Automated monthly financial reporting and recurring processes, replacing manual work.
 - Gathered requirements from non-technical stakeholders and owned the full lifecycle from design to production support.
 
-### Freelance Software Developer, Self-Employed: March 2020 to present
-Grand Turk / remote
-- Built automated data pipelines, reporting dashboards and web apps for several client businesses, integrating APIs, databases and flat files.
-- Implemented data validation and error handling for client deliverables.
+**Freelance (March 2020 to present): don't list it separately.** Jes confirmed in November 2026 that this work was for D&K, not for several clients. Use the D&K entry.
 
 ## Projects
 

@@ -73,14 +73,6 @@ li {{ margin: 0.5pt 0; break-inside: avoid; }}
 <li>Gathered requirements directly from non-technical stakeholders and delivered working solutions end to end, owning the system's full lifecycle from design to production support.</li>
 </ul>
 </div>
-<div class="entry">
-<div class="row"><span>Freelance Software Developer, Self-Employed</span><span class="date">March 2020 to Present</span></div>
-<p class="sub">Grand Turk, Turks and Caicos Islands / remote</p>
-<ul>
-<li>Built automated data pipelines, reporting dashboards, and web applications for multiple client businesses, integrating APIs, databases, and flat files into reliable systems.</li>
-<li>Implemented data validation and error-handling frameworks ensuring the accuracy and integrity of every client deliverable.</li>
-</ul>
-</div>
 
 <div class="certs entry"><h2>Certifications</h2>
 <div class="row"><span>Salesforce Essential Training, LinkedIn Learning</span><span class="date">Oct 2026</span></div>
