@@ -111,7 +111,7 @@ li {{ margin: 0.5pt 0; break-inside: avoid; }}
 </div>
 <div class="entry">
 <div class="row"><span>BEng Dissertation: Designing Tangible Micro Break Artifacts for Students (University of York)</span><span class="date">April 2026</span></div>
-<p class="sub">{link("jeslyp.github.io/Jesly/projects/micro-breaks/", "Case study")} | {link("github.com/JeslyP/Jesly/tree/HEAD/projects/micro-breaks", "Full write-up")}</p>
+<p class="sub">First-class mark (75) | {link("jeslyp.github.io/Jesly/projects/micro-breaks/", "Case study")} | {link("github.com/JeslyP/Jesly/tree/HEAD/projects/micro-breaks", "Full write-up")}</p>
 <ul>
 <li>Researched why students skip breaks with a three-day diary study (29 entries) and interviews with 8 participants; coded the data using directed content analysis (15 codes) and found that all 8 raised self-imposed guilt.</li>
 <li>Designed and compared three storyboarded concepts; a private pocket device was the only one nobody ranked last, which led to three design principles for break tools in shared study spaces.</li>

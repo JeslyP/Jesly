@@ -107,6 +107,7 @@ github.com/JeslyP/NHS-Data-Science-Project-. Tools: Python, Pandas, SQL, SQLite,
 
 ### BEng Dissertation: Mitigating Guilt and Interruption, University of York (April 2026)
 Case study: projects/micro-breaks/ · full write-up: projects/micro-breaks/README.md. Methods: Research through Design, diary study, semi-structured interviews, directed content analysis, storyboards
+- **Dissertation mark: 75, first class** (confirmed by Jes, 23 Dec 2026). This is the dissertation only; the degree is a 2:1 with an award mark of 63.
 - 8 participants, 29 diary entries over 3 days, then interviews of about 30 to 45 minutes each. University ethics approval, informed consent, anonymised data.
 - Guilt: 19 of 29 entries and 8 of 8 interviews. Time pressure: 21 of 29 entries. Fear of not restarting: 10 of 29.
 - Three storyboarded concepts, each revised. Favourite / least favourite: Digital Nudge 2/2, Ambient Glow 3/4, Tangible Ritual 3/0.

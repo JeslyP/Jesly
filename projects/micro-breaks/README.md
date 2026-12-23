@@ -1,6 +1,6 @@
 # Mitigating Guilt and Interruption: Designing Tangible Micro Break Artifacts for Student Study Environments
 
-**BEng Computer Science dissertation, University of York.** Submitted 21 April 2026. Author: Jesly Prosper. Supervisor: Jo Iacovides.
+**BEng Computer Science dissertation, University of York.** Submitted 21 April 2026. **Mark: 75 (first class).** Author: Jesly Prosper. Supervisor: Jo Iacovides.
 
 [Read the short case study](https://jeslyp.github.io/Jesly/projects/micro-breaks/)
 
@@ -127,3 +127,29 @@ User research, diary studies, semi-structured interviews, directed content analy
 8. H. Ishii and B. Ullmer, "Tangible bits: Towards seamless interfaces between people, bits and atoms," *CHI '97*, 1997. [doi:10.1145/258549.258715](https://doi.org/10.1145/258549.258715)
 9. J. Zimmerman, J. Forlizzi and S. Evenson, "Research through design as a method for interaction design research in HCI," *CHI '07*, 2007. [doi:10.1145/1240624.1240704](https://doi.org/10.1145/1240624.1240704)
 10. H.-F. Hsieh and S. E. Shannon, "Three approaches to qualitative content analysis," *Qualitative Health Research*, 2005. [doi:10.1177/1049732305276687](https://doi.org/10.1177/1049732305276687)
+
+## Other sources used in the dissertation
+
+**Micro breaks and recovery**
+
+- S. Kim, Y. A. Park and Q. Niu, "Micro-break activities at work to recover from daily work demands," *J. Organisational Behaviour*, 2017. [doi:10.1002/job.2109](https://doi.org/10.1002/job.2109)
+- J. P. Trougakos and I. Hideg, "Momentary work recovery: The role of within-day work breaks," in *Current Perspectives on Job-Stress Recovery*, 2009. [doi:10.1108/S1479-3555(2009)0000007005](https://doi.org/10.1108/S1479-3555(2009)0000007005)
+- S. Sonnentag, "Psychological detachment from work during leisure time," *Current Directions in Psychological Science*, 2012. [doi:10.1177/0963721411434979](https://doi.org/10.1177/0963721411434979)
+
+**Attention restoration**
+
+- T. Hartig, M. Mang and G. W. Evans, "Restorative effects of natural environment experiences," *Environment and Behaviour*, 1991. [doi:10.1177/0013916591231001](https://doi.org/10.1177/0013916591231001)
+- C. M. Tennessen and B. Cimprich, "Views to nature: Effects on attention," *J. Environmental Psychology*, 1995. [doi:10.1016/0272-4944(95)90016-0](https://doi.org/10.1016/0272-4944(95)90016-0)
+- M. G. Berman, J. Jonides and S. Kaplan, "The cognitive benefits of interacting with nature," *Psychological Science*, 2008. [doi:10.1111/j.1467-9280.2008.02225.x](https://doi.org/10.1111/j.1467-9280.2008.02225.x)
+
+**Related break systems**
+
+- N. Jafarinaimi et al., "Breakaway: An ambient display designed to change human behaviour," *CHI '05 Extended Abstracts*, 2005. [doi:10.1145/1056808.1057063](https://doi.org/10.1145/1056808.1057063)
+- X. Ren et al., "LightSit: An unobtrusive health-promoting system for relaxation and fitness microbreaks at work," *Sensors*, 2019. [doi:10.3390/s19092162](https://doi.org/10.3390/s19092162)
+
+**Design fiction and diary methods**
+
+- J. Bleecker, *Design Fiction: A Short Essay on Design, Science, Fact and Fiction*, Near Future Laboratory, 2009.
+- E. P. S. Baumer, M. Blythe and T. J. Tanenbaum, "Evaluating Design Fiction: The Right Tool for the Job," *DIS '20*, 2020. [doi:10.1145/3357236.3395464](https://doi.org/10.1145/3357236.3395464)
+- S. Ohly et al., "Diary studies in organisational research," *J. Personnel Psychology*, 2010. [doi:10.1027/1866-5888/a000009](https://doi.org/10.1027/1866-5888/a000009)
+- N. Bolger, A. Davis and E. Rafaeli, "Diary methods: Capturing life as it is lived," *Annual Review of Psychology*, 2003. [doi:10.1146/annurev.psych.54.101601.145030](https://doi.org/10.1146/annurev.psych.54.101601.145030)
