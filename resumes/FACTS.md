@@ -1,7 +1,7 @@
 # Résumé fact bank
 
 Every tailored résumé is written **only** from the facts below. If a claim is not here, it does not go on a résumé until it has been checked and added.
-Last verified: 27 October 2026 (D&K dates confirmed as June 2023 to present; fraud project results added from the executed notebook).
+Last verified: 23 December 2026 (location is now York; dissertation facts checked against the submitted report. Earlier, 27 October 2026: D&K dates confirmed as June 2023 to present; fraud project results added from the executed notebook).
 
 ## Rules for tailoring
 
@@ -30,7 +30,7 @@ Last verified: 27 October 2026 (D&K dates confirmed as June 2023 to present; fra
 
 ## Contact and status
 
-- London, UK. British citizen with an unrestricted right to work in the UK.
+- York, UK. British citizen with an unrestricted right to work in the UK.
 - Phone (applications only, not on the public site résumé): +44 7713 676038 · +1 649 245 7928
 - jeslyprosper@gmail.com · linkedin.com/in/jeslyprosper · github.com/JeslyP · Portfolio: jeslyp.github.io/Jesly
 - Languages: English and Haitian Creole (fluent)
@@ -106,10 +106,11 @@ github.com/JeslyP/NHS-Data-Science-Project-. Tools: Python, Pandas, SQL, SQLite,
 - Wrote SQL reports with outer joins (hospitals per city, departments, preferred patients) and an ethics analysis.
 
 ### BEng Dissertation: Mitigating Guilt and Interruption, University of York (April 2026)
-Case study: projects/micro-breaks/. Methods: Research through Design, diary study, semi-structured interviews, directed content analysis, storyboards
+Case study: projects/micro-breaks/ · full write-up: projects/micro-breaks/README.md. Methods: Research through Design, diary study, semi-structured interviews, directed content analysis, storyboards
 - 8 participants, 29 diary entries over 3 days, then interviews of about 30 to 45 minutes each. University ethics approval, informed consent, anonymised data.
 - Guilt: 19 of 29 entries and 8 of 8 interviews. Time pressure: 21 of 29 entries. Fear of not restarting: 10 of 29.
 - Three storyboarded concepts, each revised. Favourite / least favourite: Digital Nudge 2/2, Ambient Glow 3/4, Tangible Ritual 3/0.
+- 15-code codebook (deductive and inductive codes). Six of 8 participants suggested hybrid concepts.
 - Output: three design principles and the "commitment threshold" idea. **Storyboards only; no working prototype was built.**
 - Don't publish the full PDF: it lists each participant's age, gender, course and year.
 

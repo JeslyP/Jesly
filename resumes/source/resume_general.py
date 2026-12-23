@@ -13,7 +13,7 @@ def build(with_email, with_phone=False):
         contact = ["+44 7713 676038", "+1 649 245 7928"] + contact
     contact += [link("linkedin.com/in/jeslyprosper"), link("github.com/JeslyP"),
                 link("jeslyp.github.io/Jesly", "Portfolio: jeslyp.github.io/Jesly"),
-                "London, UK", "British citizen (unrestricted right to work in the UK)"]
+                "York, UK", "British citizen (unrestricted right to work in the UK)"]
     contact_html = '<span class="sep">|</span>'.join(f"<span>{c}</span>" for c in contact)
     return f"""<!doctype html><html><head><meta charset="utf-8"><title>Jesly Prosper Resume</title>
 <style>
@@ -46,7 +46,7 @@ li {{ margin: 0.5pt 0; break-inside: avoid; }}
 <div class="skills">
 <p><b>Programming &amp; Data:</b> Python (Flask, Pandas, NumPy, Scikit-learn, PyTorch), Java, JavaScript/TypeScript (React, Next.js), SQL (T-SQL, PostgreSQL, MS SQL Server), Supabase</p>
 <p><b>Machine Learning &amp; Analytics:</b> Fraud detection, imbalanced classification (precision, recall, PR-AUC), predictive modelling (Logistic Regression, Gradient Boosting), clustering (K-Means), deep learning (CNNs, PyTorch), statistical analysis, ETL pipeline design, LLM agents (Claude API, tool use, structured output, guardrails, prompt-injection testing, LLM evaluation)</p>
-<p><b>Business &amp; Financial Analysis:</b> Financial reporting, revenue and cost analysis, KPI tracking, forecasting support, requirements gathering, business process mapping</p>
+<p><b>Business &amp; Financial Analysis:</b> Financial reporting, revenue and cost analysis, KPI tracking, forecasting support, requirements gathering, business process mapping, user research (diary studies, interviews, content analysis)</p>
 <p><b>Cloud &amp; Engineering Practice:</b> AWS (Lambda, API Gateway, SQS, SNS, CloudWatch, ECR, S3, EC2), Terraform, Docker, Snowflake, Git, CI/CD pipelines, REST API design, automated testing, Agile delivery (Jira)</p>
 <p><b>Reporting &amp; AI Tools:</b> Tableau, Power BI, advanced Excel (pivot tables, complex formulas), PowerPoint, Power Apps and Power Automate, everyday use of AI tools (Claude, GitHub Copilot) for development and analysis</p>
 <p><b>Languages:</b> Fluent in English and Haitian Creole</p>
@@ -110,14 +110,22 @@ li {{ margin: 0.5pt 0; break-inside: avoid; }}
 </ul>
 </div>
 <div class="entry">
+<div class="row"><span>BEng Dissertation: Designing Tangible Micro Break Artifacts for Students (University of York)</span><span class="date">April 2026</span></div>
+<p class="sub">{link("jeslyp.github.io/Jesly/projects/micro-breaks/", "Case study")} | {link("github.com/JeslyP/Jesly/tree/HEAD/projects/micro-breaks", "Full write-up")}</p>
+<ul>
+<li>Researched why students skip breaks with a three-day diary study (29 entries) and interviews with 8 participants; coded the data using directed content analysis (15 codes) and found that all 8 raised self-imposed guilt.</li>
+<li>Designed and compared three storyboarded concepts; a private pocket device was the only one nobody ranked last, which led to three design principles for break tools in shared study spaces.</li>
+</ul>
+</div>
+<div class="entry">
 <div class="row"><span>Autonomous Robotics System (University of York)</span><span class="date">January 2026</span></div>
 <p class="sub">{link("github.com/JeslyP/AUROJES2025/tree/My_fix-for-assignement", "github.com/JeslyP/AUROJES2025")}</p>
 <ul>
 <li>Designed and implemented an autonomous multi-robot barrel-collection system for TurtleBot3 Waffle Pi robots in a Gazebo simulation, using Python and ROS2 within a Dockerised development environment.</li>
-<li>Built an 8-state finite state machine (searching, approaching, positioning, picking up, delivering, offloading, clearing space, decontaminating) to coordinate patrol navigation, target selection, pickup, delivery, and decontamination behaviours.</li>
+<li>Built an 8-state finite state machine to coordinate patrol, target selection, pickup, delivery, and decontamination.</li>
 <li>Used the Nav2 stack for waypoint-based patrol navigation and LiDAR-based obstacle sectoring for real-time obstacle avoidance, combined with a proportional controller for visual servoing to align and approach detected targets.</li>
 <li>Implemented hysteresis-based target selection to prevent oscillation between similarly-sized detections, plus a timeout and escape manoeuvre to recover automatically when the robot became stuck.</li>
-<li>Designed and ran five distinct test scenarios (baseline, sensor noise robustness, varied item distribution via random seed, open environment, and a full-complexity stress test combining noise and obstacles), each run for 3 hours of simulation time, achieving 90 to 100% detection accuracy across scenarios.</li>
+<li>Designed and ran five test scenarios (baseline, sensor noise, random item distribution, open environment, full stress test), each for 3 hours of simulation time, achieving 90 to 100% detection accuracy.</li>
 </ul>
 </div>
 <div class="entry">
@@ -132,7 +140,7 @@ li {{ margin: 0.5pt 0; break-inside: avoid; }}
 <div class="row"><span>CIFAR-10 Image Classification (University of York)</span><span class="date">May 2025</span></div>
 <p class="sub">{link("github.com/JeslyP/IMLOCW")}</p>
 <ul>
-<li>Built a CNN from scratch in PyTorch (three convolutional blocks with batch normalisation and dropout, trained with Adam and a scheduled learning rate over 20 epochs), achieving 79% test accuracy on a 40,000/10,000/10,000 train/validation/test split.</li>
+<li>Built a CNN from scratch in PyTorch (three convolutional blocks with batch normalisation and dropout, trained with Adam and a scheduled learning rate over 20 epochs), achieving 79% test accuracy on a 40k/10k/10k split.</li>
 </ul>
 </div>
 <div class="entry">
